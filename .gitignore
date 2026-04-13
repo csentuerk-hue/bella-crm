@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.web/
+.states/
+.reflex/
+exports/
+backend.zip
+frontend.zip
+run_stdout.log
+run_stderr.log
